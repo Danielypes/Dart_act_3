@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "homework_csharp_converted"
+  ],
+  "packages": [
+    {
+      "name": "homework_csharp_converted",
+      "version": "1.0.0",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}
